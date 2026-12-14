@@ -1,9 +1,9 @@
 <div align="center">
 
-<!-- Custom Animated Cute Dark-Mode Hero -->
+<!-- Custom Animated Cute Dark-Mode Hero (Floating Background) -->
 <img src="./assets/hero.svg" width="100%" alt="Satyam Pandey — Full-Stack MERN & Applied AI Engineer" />
 
-<!-- Dynamic Typing Bio (Emoji-free URL for reliable GitHub rendering) -->
+<!-- Dynamic Typing Bio -->
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1200&color=CBA6F7&center=true&vCenter=true&width=560&height=32&lines=Building+Full-Stack+Web+Apps;Architecting+LangChain+%26+Agentic+Workflows;GATE+CSE+Aspirant+%26+Open+Source+Builder" alt="Typing SVG" />
 </a>
@@ -55,8 +55,8 @@ Hey there! I'm **Satyam Pandey** (`@Satyam543p`) — a **CSE student** crafting 
 
 <br />
 
-- 🎓 Diving deep into **GATE CSE** while building [codeforgate-site](https://github.com/Satyam543p/codeforgate-site).
-- 🧪 Experimenting with autonomous agent pipelines in [Langchain-Lab](https://github.com/Satyam543p/Langchain-Lab).
+- 🎓 Preparing for **GATE CSE** and refining **[GateConsole](https://gateconsole.vercel.app)** — a dedicated exam-strategy, practice-drill, and mock-test platform.
+- 🧪 Experimenting with autonomous agent pipelines in **[Langchain-Lab](https://github.com/Satyam543p/Langchain-Lab)**.
 - 🎨 Designing smooth, high-converting interfaces with **JavaScript**, **React**, and **GSAP**.
 
 </details>
@@ -88,45 +88,36 @@ Hey there! I'm **Satyam Pandey** (`@Satyam543p`) — a **CSE student** crafting 
 
 ### 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Satyam543p/Langchain-Lab"><b>🧪 Langchain-Lab</b></a><br />
-      <sub>Experimental lab for building AI workflows, agents, and LLM pipelines with <b>Python</b> and <b>LangChain</b>.</sub><br /><br />
-      <code>Python</code> · <code>LangChain</code> · <code>AI Agents</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Satyam543p/Business-Portfolio"><b>💼 Business-Portfolio</b></a><br />
-      <sub><b>Code Captain Agency Storefront</b> — High-converting B2B direct-booking portfolio & headless CMS with <b>React</b>, <b>Redux Toolkit</b>, <b>GSAP</b> & <b>Appwrite</b>.</sub><br /><br />
-      <code>React</code> · <code>Redux Toolkit</code> · <code>GSAP</code> · <code>Appwrite</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Satyam543p/codeforgate-site"><b>🎓 codeforgate-site</b></a><br />
-      <sub>Dedicated web platform and resource hub built for <b>GATE Computer Science</b> preparation.</sub><br /><br />
-      <code>GATE CSE</code> · <code>Web Hub</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Satyam543p/React-Projects"><b>⚛️ React-Projects</b></a><br />
-      <sub>Curated collection of practical <b>React.js</b> & <b>Tailwind CSS</b> apps covering Hooks, APIs & state management.</sub><br /><br />
-      <code>React.js</code> · <code>Tailwind CSS</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Satyam543p/Frontend-practice"><b>🎨 Frontend-practice</b></a><br />
-      <sub><b>30+ interactive frontend mini-projects</b> built with <b>HTML5</b>, <b>CSS3</b>, and modern <b>JavaScript</b>.</sub><br /><br />
-      <code>HTML5</code> · <code>CSS3</code> · <code>JavaScript</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Satyam543p?tab=repositories"><b>🌌 Explore More Builds ↗</b></a><br />
-      <sub>Browse all open-source experiments, AI prototypes, and full-stack templates on my GitHub.</sub><br /><br />
-      <code>Open Source</code> · <code>Full-Stack</code> · <code>AI</code>
-    </td>
-  </tr>
-</table>
+<div align="center">
 
+<a href="https://github.com/Satyam543p/GateConsole">
+  <img src="./assets/projects/gateconsole.svg" width="49%" alt="GateConsole" />
+</a>
+<a href="https://github.com/Satyam543p/Langchain-Lab">
+  <img src="./assets/projects/langchain-lab.svg" width="49%" alt="Langchain-Lab" />
+</a>
+
+<a href="https://github.com/Satyam543p/Business-Portfolio">
+  <img src="./assets/projects/business-portfolio.svg" width="49%" alt="Business-Portfolio" />
+</a>
+<a href="https://github.com/Satyam543p/codeforgate-site">
+  <img src="./assets/projects/codeforgate.svg" width="49%" alt="codeforgate-site" />
+</a>
+
+<a href="https://github.com/Satyam543p/React-Projects">
+  <img src="./assets/projects/react-projects.svg" width="49%" alt="React-Projects" />
+</a>
+<a href="https://github.com/Satyam543p/Frontend-practice">
+  <img src="./assets/projects/frontend-practice.svg" width="49%" alt="Frontend-practice" />
+</a>
+
+<br />
+
+<a href="https://gateconsole.vercel.app" target="_blank">
+  <img src="https://img.shields.io/badge/⚡_GateConsole_Live_Demo-1E1E2E?style=flat&logo=vercel&logoColor=94E2D5" height="22" alt="GateConsole Live" />
+</a>
+
+</div>
 ---
 
 ### 📊 GitHub Telemetry
@@ -153,7 +144,7 @@ Hey there! I'm **Satyam Pandey** (`@Satyam543p`) — a **CSE student** crafting 
 
 <br />
 
-<!-- Matching Cute Footer -->
+<!-- Matching Cute Footer (Floating Background) -->
 <img src="./assets/footer.svg" width="100%" alt="Thanks for visiting!" />
 
 </div>
