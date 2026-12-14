@@ -1,16 +1,16 @@
 <div align="center">
 
-<!-- Custom Animated Cute Dark-Mode Hero (save assets/hero.svg below) -->
+<!-- Custom Animated Cute Dark-Mode Hero -->
 <img src="./assets/hero.svg" width="100%" alt="Satyam Pandey — Full-Stack MERN & Applied AI Engineer" />
 
-<!-- Dynamic Typing Bio -->
+<!-- Dynamic Typing Bio (Emoji-free URL for reliable GitHub rendering) -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1200&color=CBA6F7&center=true&vCenter=true&width=560&height=32&lines=✨+Building+Full-Stack+Web+Apps;🤖+Architecting+LangChain+%26+Agentic+Workflows;🎓+GATE+CSE+Aspirant+%26+Open+Source+Builder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1200&color=CBA6F7&center=true&vCenter=true&width=560&height=32&lines=Building+Full-Stack+Web+Apps;Architecting+LangChain+%26+Agentic+Workflows;GATE+CSE+Aspirant+%26+Open+Source+Builder" alt="Typing SVG" />
 </a>
 
 <br />
 
-<!-- Compact, Sleek Action Links -->
+<!-- Compact, Sleek Action Links + Profile Views -->
 <p align="center">
   <a href="https://satyampandey543.netlify.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-1E1E2E?style=flat&logo=netlify&logoColor=94E2D5" height="22" alt="Portfolio" />
@@ -27,6 +27,8 @@
   <a href="https://github.com/Satyam543p" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-1E1E2E?style=flat&logo=github&logoColor=CBA6F7" height="22" alt="GitHub" />
   </a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=Satyam543p&label=Views&color=CBA6F7&style=flat" height="22" alt="Profile Views" />
 </p>
 
 </div>
@@ -55,7 +57,7 @@ Hey there! I'm **Satyam Pandey** (`@Satyam543p`) — a **CSE student** crafting 
 
 - 🎓 Diving deep into **GATE CSE** while building [codeforgate-site](https://github.com/Satyam543p/codeforgate-site).
 - 🧪 Experimenting with autonomous agent pipelines in [Langchain-Lab](https://github.com/Satyam543p/Langchain-Lab).
-- 🎨 Designing smooth, high-converting interfaces with **React**, **TypeScript**, and **GSAP**.
+- 🎨 Designing smooth, high-converting interfaces with **JavaScript**, **React**, and **GSAP**.
 
 </details>
 
@@ -65,9 +67,9 @@ Hey there! I'm **Satyam Pandey** (`@Satyam543p`) — a **CSE student** crafting 
 
 <div align="center">
 
-<!-- Cute Rounded-Square Icon Grid -->
+<!-- Cute Rounded-Square Icon Grid (JavaScript leading) -->
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=react,ts,redux,tailwind,nodejs,express,python,fastapi,mongodb,appwrite,supabase&theme=dark&perline=11" alt="Core Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=js,react,ts,redux,tailwind,nodejs,express,python,fastapi,mongodb,appwrite,supabase&theme=dark&perline=12" alt="Core Tech Stack" />
 </a>
 
 <br /><br />
@@ -112,10 +114,15 @@ Hey there! I'm **Satyam Pandey** (`@Satyam543p`) — a **CSE student** crafting 
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/Satyam543p/Frontend-practice"><b>🎨 Frontend-practice</b></a><br />
       <sub><b>30+ interactive frontend mini-projects</b> built with <b>HTML5</b>, <b>CSS3</b>, and modern <b>JavaScript</b>.</sub><br /><br />
       <code>HTML5</code> · <code>CSS3</code> · <code>JavaScript</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Satyam543p?tab=repositories"><b>🌌 Explore More Builds ↗</b></a><br />
+      <sub>Browse all open-source experiments, AI prototypes, and full-stack templates on my GitHub.</sub><br /><br />
+      <code>Open Source</code> · <code>Full-Stack</code> · <code>AI</code>
     </td>
   </tr>
 </table>
@@ -136,12 +143,17 @@ Hey there! I'm **Satyam Pandey** (`@Satyam543p`) — a **CSE student** crafting 
 <br /><br />
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Satyam543p&show_icons=true&theme=catppuccin_mocha&hide_border=true&bg_color=00000000" height="160" alt="Satyam543p GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Satyam543p&layout=compact&theme=catppuccin_mocha&hide_border=true&bg_color=00000000" height="160" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Satyam543p&show_icons=true&count_private=true&theme=catppuccin_mocha&hide_border=true&bg_color=00000000" height="160" alt="Satyam543p GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Satyam543p&layout=compact&hide=batchfile&theme=catppuccin_mocha&hide_border=true&bg_color=00000000" height="160" alt="Top Languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Satyam543p&theme=catppuccin_mocha&hide_border=true&background=00000000" alt="GitHub Streak" />
 </p>
+
+<br />
+
+<!-- Matching Cute Footer -->
+<img src="./assets/footer.svg" width="100%" alt="Thanks for visiting!" />
 
 </div>
