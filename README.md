@@ -90,34 +90,25 @@ Hey there! I'm **Satyam Pandey** (`@Satyam543p`) — a **CSE student** crafting 
 
 <div align="center">
 
-<a href="https://github.com/Satyam543p/GateConsole">
-  <img src="./assets/projects/gateconsole.svg" width="49%" alt="GateConsole" />
-</a>
-<a href="https://github.com/Satyam543p/Langchain-Lab">
-  <img src="./assets/projects/langchain-lab.svg" width="49%" alt="Langchain-Lab" />
-</a>
+<a href="https://github.com/Satyam543p/GateConsole"><img src="./assets/projects/gateconsole.svg" width="49%" alt="GateConsole" /></a> <a href="https://github.com/Satyam543p/Langchain-Lab"><img src="./assets/projects/langchain-lab.svg" width="49%" alt="Langchain-Lab" /></a>
 
-<a href="https://github.com/Satyam543p/Business-Portfolio">
-  <img src="./assets/projects/business-portfolio.svg" width="49%" alt="Business-Portfolio" />
-</a>
-<a href="https://github.com/Satyam543p/codeforgate-site">
-  <img src="./assets/projects/codeforgate.svg" width="49%" alt="codeforgate-site" />
-</a>
+<a href="https://github.com/Satyam543p/Business-Portfolio"><img src="./assets/projects/business-portfolio.svg" width="49%" alt="Business-Portfolio" /></a> <a href="https://github.com/Satyam543p/codeforgate-site"><img src="./assets/projects/codeforgate.svg" width="49%" alt="codeforgate-site" /></a>
 
-<a href="https://github.com/Satyam543p/React-Projects">
-  <img src="./assets/projects/react-projects.svg" width="49%" alt="React-Projects" />
-</a>
-<a href="https://github.com/Satyam543p/Frontend-practice">
-  <img src="./assets/projects/frontend-practice.svg" width="49%" alt="Frontend-practice" />
-</a>
+<a href="https://github.com/Satyam543p/megablog"><img src="./assets/projects/megablog.svg" width="49%" alt="MegaBlog" /></a> <a href="https://github.com/Satyam543p/React-Projects"><img src="./assets/projects/react-projects.svg" width="49%" alt="React-Projects" /></a>
+
+<a href="https://github.com/Satyam543p/Frontend-practice"><img src="./assets/projects/frontend-practice.svg" width="49%" alt="Frontend-practice" /></a> <a href="https://github.com/Satyam543p?tab=repositories"><img src="./assets/projects/more-repos.svg" width="49%" alt="Explore More Repositories" /></a>
 
 <br />
 
-<a href="https://gateconsole.vercel.app" target="_blank">
-  <img src="https://img.shields.io/badge/⚡_GateConsole_Live_Demo-1E1E2E?style=flat&logo=vercel&logoColor=94E2D5" height="22" alt="GateConsole Live" />
-</a>
+<sub><b>🌐 Live Deployments:</b> &nbsp;
+  <a href="https://gateconsole.vercel.app" target="_blank">GateConsole ↗</a> &nbsp;·&nbsp;
+  <a href="https://codecaptainstudio.netlify.app" target="_blank">Code Captain Studio ↗</a> &nbsp;·&nbsp;
+  <a href="https://codeforgate.netlify.app" target="_blank">CodeForGate ↗</a> &nbsp;·&nbsp;
+  <a href="https://megablog-satyam.netlify.app/" target="_blank">MegaBlog ↗</a>
+</sub>
 
 </div>
+
 ---
 
 ### 📊 GitHub Telemetry

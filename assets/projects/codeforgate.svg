@@ -17,6 +17,8 @@
   <text x="386" y="34" font-size="13" fill="#89B4FA">✧
     <animate attributeName="opacity" values="1;0.3;1" dur="2.6s" repeatCount="indefinite" />
   </text>
+  <rect x="288" y="18" width="84" height="20" rx="10" fill="#89B4FA" fill-opacity="0.16" stroke="#89B4FA" stroke-opacity="0.4" stroke-width="1" />
+  <text x="330" y="32" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600" fill="#89B4FA">LIVE ↗</text>
 
   <text x="22" y="36" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#CDD6F4">🎓 codeforgate-site</text>
   <text x="22" y="64" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#A6ADC8">Dedicated web platform and structured</text>

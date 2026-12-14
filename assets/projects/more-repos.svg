@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 155" width="420" height="155">
+  <defs>
+    <linearGradient id="xBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181825" />
+      <stop offset="100%" stop-color="#1E1E2E" />
+    </linearGradient>
+    <radialGradient id="xOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#CBA6F7" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#CBA6F7" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="xClip"><rect x="2" y="2" width="416" height="151" rx="16" /></clipPath>
+  </defs>
+  <rect x="2" y="2" width="416" height="151" rx="16" fill="url(#xBg)" stroke="#45475A" stroke-dasharray="6 4" stroke-width="1.5" />
+  <g clip-path="url(#xClip)">
+    <circle cx="370" cy="25" r="75" fill="url(#xOrb)" />
+  </g>
+  <text x="386" y="34" font-size="13" fill="#CBA6F7">✧
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.5s" repeatCount="indefinite" />
+  </text>
+
+  <text x="22" y="36" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#CDD6F4">🌌 Explore All Builds ↗</text>
+  <text x="22" y="64" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#A6ADC8">Browse all open-source experiments, AI</text>
+  <text x="22" y="83" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#A6ADC8">prototypes, and full-stack templates.</text>
+
+  <rect x="22" y="108" width="92" height="24" rx="12" fill="#11111B" stroke="#313244" />
+  <text x="68" y="124" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#CBA6F7">Open Source</text>
+  <rect x="122" y="108" width="92" height="24" rx="12" fill="#11111B" stroke="#313244" />
+  <text x="168" y="124" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#89DCEB">View All ↗</text>
+</svg>
