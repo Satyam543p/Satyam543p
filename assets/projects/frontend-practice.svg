@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 155" width="420" height="155">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181825" />
+      <stop offset="100%" stop-color="#1E1E2E" />
+    </linearGradient>
+    <radialGradient id="fOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F9E2AF" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#F9E2AF" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="fClip"><rect x="2" y="2" width="416" height="151" rx="16" /></clipPath>
+  </defs>
+  <rect x="2" y="2" width="416" height="151" rx="16" fill="url(#fBg)" stroke="#F9E2AF" stroke-opacity="0.4" stroke-width="1.5" />
+  <g clip-path="url(#fClip)">
+    <circle cx="370" cy="25" r="75" fill="url(#fOrb)" />
+  </g>
+  <text x="386" y="34" font-size="13" fill="#F9E2AF">✧
+    <animate attributeName="opacity" values="1;0.3;1" dur="3s" repeatCount="indefinite" />
+  </text>
+
+  <text x="22" y="36" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#CDD6F4">🎨 Frontend-practice</text>
+  <text x="22" y="64" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#A6ADC8">30+ interactive frontend mini-projects built</text>
+  <text x="22" y="83" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#A6ADC8">from scratch with HTML5, CSS3 &amp; modern JS.</text>
+
+  <rect x="22" y="108" width="58" height="24" rx="12" fill="#11111B" stroke="#313244" />
+  <text x="51" y="124" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#FAB387">HTML5</text>
+  <rect x="88" y="108" width="52" height="24" rx="12" fill="#11111B" stroke="#313244" />
+  <text x="114" y="124" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#89B4FA">CSS3</text>
+  <rect x="148" y="108" width="88" height="24" rx="12" fill="#11111B" stroke="#313244" />
+  <text x="192" y="124" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#F9E2AF">JavaScript</text>
+</svg>
